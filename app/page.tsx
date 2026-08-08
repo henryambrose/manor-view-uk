@@ -7,9 +7,37 @@ import { Gallery } from "@/components/gallery"
 import { Contact } from "@/components/contact"
 import { ThemeSwitcher } from "@/components/theme-switcher"
 
+const JSON_LD = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://manorviewcarehome.co.uk/#business",
+  name: "Manor View Care Home",
+  description:
+    "Residential and nursing care home in Hatfield, Doncaster offering long stays, short stays, respite, palliative, and dementia (EMI) care.",
+  url: "https://manorviewcarehome.co.uk",
+  telephone: "+441302350877",
+  email: "manager.manorview@lasohealthcare.co.uk",
+  image: "https://manorviewcarehome.co.uk/images/hero.png",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "19 Manor Road",
+    addressLocality: "Hatfield",
+    addressRegion: "Doncaster",
+    postalCode: "DN7 6BH",
+    addressCountry: "GB",
+  },
+  sameAs: [
+    "https://www.carehome.co.uk/carehome.cfm/searchazref/20004003MANA",
+  ],
+}
+
 export default function Page() {
   return (
     <main className="min-h-screen bg-background">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
+      />
       <ThemeSwitcher />
       <Hero />
       <AwardMarquee />

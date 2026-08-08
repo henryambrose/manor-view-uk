@@ -15,11 +15,51 @@ const fraunces = Fraunces({
   style: ['normal', 'italic'],
 })
 
+const siteUrl = 'https://manorviewcarehome.co.uk'
+const title = 'Manor View Care Home | Residential & Nursing Care, Doncaster'
+const description =
+  "CQC-rated 'Good' residential and nursing care home in Hatfield, Doncaster. Dementia and EMI specialists, en-suite rooms, and a warm, family-run environment. Book a visit today."
+
 export const metadata: Metadata = {
-  title: 'Manor View Care Home',
-  description:
-    'Premium residential and nursing care home set in beautiful surroundings. Compassionate, person-centred care your family can trust.',
-  generator: 'v0.app',
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: title,
+    template: '%s | Manor View Care Home',
+  },
+  description,
+  applicationName: 'Manor View Care Home',
+  alternates: {
+    canonical: '/',
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+    },
+  },
+  openGraph: {
+    type: 'website',
+    locale: 'en_GB',
+    url: siteUrl,
+    siteName: 'Manor View Care Home',
+    title,
+    description,
+    images: [
+      {
+        url: '/images/hero.png',
+        alt: 'Manor View Care Home, Hatfield, Doncaster',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title,
+    description,
+    images: ['/images/hero.png'],
+  },
   icons: {
     icon: [
       {
