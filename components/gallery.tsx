@@ -6,8 +6,8 @@ import { ChevronLeft, ChevronRight } from "lucide-react"
 import { Reveal } from "@/components/reveal"
 
 const GALLERY_IMAGES = [
-  { src: "/images/location-1.jpg", alt: "The garden and patio at Manor View Care Home" },
-  { src: "/images/location-2.jpg", alt: "The entrance to Manor View Care Home" },
+  { src: "/images/location-1.jpg", alt: "The entrance to Manor View Care Home" },
+  { src: "/images/location-2.jpg", alt: "The garden and patio at Manor View Care Home" },
   { src: "/images/location-3.jpg", alt: "A communal lounge at Manor View" },
   { src: "/images/location-4.jpg", alt: "A resident bedroom at Manor View" },
   { src: "/images/location-5.jpg", alt: "A resident bedroom with en-suite at Manor View" },
