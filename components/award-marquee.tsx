@@ -1,7 +1,7 @@
 import Image from "next/image"
 
 // Update this when the carehomes.co.uk score changes.
-const CAREHOME_RATING = "9.2"
+const CAREHOME_RATING = "9.5"
 
 function Row({ ariaHidden = false }: { ariaHidden?: boolean }) {
   return (

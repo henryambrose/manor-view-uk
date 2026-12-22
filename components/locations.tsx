@@ -14,7 +14,7 @@ const HIGHLIGHTS = [
   "Bespoke care plans and meal choices",
   "Strong community links",
   "Passionate and long-standing staff",
-  "No top-up fees",
+  
 ]
 
 const CARE_TYPES = [
@@ -49,9 +49,9 @@ export function Locations() {
 
       <Reveal>
         <div className="grid gap-8 rounded-xl bg-card p-6 shadow-sm ring-1 ring-border md:grid-cols-2 md:p-8">
-          <div className="relative aspect-[4/3] overflow-hidden rounded-lg md:aspect-auto">
+          <div className="relative aspect-4/3 overflow-hidden rounded-lg md:aspect-auto">
             <Image
-              src="/images/location-1.png"
+              src="/images/location-1.jpg"
               alt="Manor View Care Home"
               fill
               sizes="(max-width: 768px) 100vw, 50vw"

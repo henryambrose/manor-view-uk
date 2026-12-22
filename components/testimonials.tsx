@@ -1,6 +1,6 @@
 import { Reveal } from "@/components/reveal"
 
-const CAREHOME_RATING = "9.2"
+const CAREHOME_RATING = "9.5"
 const CAREHOME_PROFILE_URL =
   "https://www.carehome.co.uk/carehome.cfm/searchazref/20004003MANA"
 

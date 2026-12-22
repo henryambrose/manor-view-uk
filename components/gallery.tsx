@@ -5,14 +5,12 @@ import Image from "next/image"
 import { ChevronLeft, ChevronRight } from "lucide-react"
 import { Reveal } from "@/components/reveal"
 
-// Placeholder photos - swap for the client's real gallery photos once received.
 const GALLERY_IMAGES = [
-  { src: "/images/location-1.png", alt: "Manor View Care Home exterior" },
-  { src: "/images/location-2.png", alt: "A resident bedroom at Manor View" },
-  { src: "/images/location-3.png", alt: "A communal lounge at Manor View" },
-  { src: "/images/hero.png", alt: "A resident sharing tea with a caregiver" },
-  { src: "/images/testimonial-1.png", alt: "A resident enjoying the gardens" },
-  { src: "/images/testimonial-2.png", alt: "A resident in the activities lounge" },
+  { src: "/images/location-1.jpg", alt: "The garden and patio at Manor View Care Home" },
+  { src: "/images/location-2.jpg", alt: "The entrance to Manor View Care Home" },
+  { src: "/images/location-3.jpg", alt: "A communal lounge at Manor View" },
+  { src: "/images/location-4.jpg", alt: "A resident bedroom at Manor View" },
+  { src: "/images/location-5.jpg", alt: "A resident bedroom with en-suite at Manor View" },
 ]
 
 export function Gallery() {
