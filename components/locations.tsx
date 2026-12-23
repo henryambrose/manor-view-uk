@@ -6,7 +6,6 @@ const HIGHLIGHTS = [
   "35 large single rooms, many with en-suite facilities",
   "Dementia and EMI specialists",
   "Curated gardens",
-  "Bistro",
   "Quiet lounge",
   "Communal activities lounge",
   "Daily activities",
