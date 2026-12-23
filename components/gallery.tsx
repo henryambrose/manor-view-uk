@@ -11,6 +11,9 @@ const GALLERY_IMAGES = [
   { src: "/images/location-3.jpg", alt: "A communal lounge at Manor View" },
   { src: "/images/location-4.jpg", alt: "A resident bedroom at Manor View" },
   { src: "/images/location-5.jpg", alt: "A resident bedroom with en-suite at Manor View" },
+  { src: "/images/location-6.jpeg", alt: "A resident's personalised bedroom nook at Manor View" },
+  { src: "/images/location-7.jpeg", alt: "A resident bedroom at Manor View" },
+  { src: "/images/location-8.jpeg", alt: "A corridor at Manor View" },
 ]
 
 export function Gallery() {
